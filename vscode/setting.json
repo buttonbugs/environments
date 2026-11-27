@@ -25,5 +25,6 @@
         "python": false
     },
     "platformio-ide.disablePIOHomeStartup": true,
-    "C_Cpp.autoAddFileAssociations": true
+    "C_Cpp.autoAddFileAssociations": true,
+    "platformio-ide.autoOpenPlatformIOIniFile": false
 }
