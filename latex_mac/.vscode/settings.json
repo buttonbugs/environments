@@ -1,4 +1,6 @@
 {
     "workbench.colorTheme": "Light Modern",
-    "editor.wordWrap": "on"
+    "editor.wordWrap": "on",
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.latex.clean.subfolder.enabled": true
 }
